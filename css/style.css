@@ -303,3 +303,100 @@ form input[type="submit"]:hover,
 form input[type="submit"]:active {
     background: var(--brand-burnt-red);
 }
+
+
+/* Responsive Layout */
+@media screen and (max-width: 600px) {
+
+    /* Header */
+    #PageHeader .header-top {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        margin: 0 auto;
+        padding: 15px;
+    }
+
+    /* Navigation */
+    .horizontal-menu ul {
+        flex-direction: column;
+        gap: 5px;
+        width: 100%;
+    }
+
+    .horizontal-menu ul li {
+        width: 100%;
+    }
+
+    #PageHeader .horizontal-menu a:link,
+    #PageHeader .horizontal-menu a:visited {
+        display: block;
+        width: 100%;
+        padding: 12px;
+    }
+
+    /* Main Content */
+    #PageMain {
+        width: 100%;
+        padding: 15px;
+        min-width: 0;
+    }
+
+    /* Images */
+    .typography .float-right {
+        float: none;
+        display: block;
+        max-width: 100%;
+        width: 100%;
+        margin: 0 0 15px;
+    }
+
+    /* Tables */
+    .typography table {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+
+    .typography th,
+    .typography td {
+        padding: 6px;
+        font-size: 14px;
+    }
+
+    /* Cards */
+    .typography .card {
+        flex-basis: 100%;
+    }
+
+    /* Forms */
+    form {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 15px;
+    }
+
+    form > div.inline-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    form > div.inline-row label {
+        flex: none;
+        padding-right: 0;
+        margin-bottom: 5px;
+    }
+
+    form > div.inline-row input,
+    form > div.inline-row select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Footer */
+    #PageFooter {
+        padding: 15px;
+    }
+}
