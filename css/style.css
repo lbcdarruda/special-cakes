@@ -395,6 +395,14 @@ form input[type="submit"]:active {
         min-width: 0;
     }
 
+    form input[type="date"] {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        -webkit-appearance: none;
+    }
+
     /* Footer */
     #PageFooter {
         padding: 15px;
