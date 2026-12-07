@@ -286,7 +286,8 @@ form > div.inline-row label {
 
 form > div.inline-row input,
 form > div.inline-row select {
-    flex: 1 1 auto;
+    flex: 1 1 0;
+    min-width: 0;
 }
 
 form input[type="submit"] {
@@ -306,7 +307,7 @@ form input[type="submit"]:active {
 
 
 /* Responsive Layout */
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 650px) {
 
     /* Header */
     #PageHeader .header-top {
