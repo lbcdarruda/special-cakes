@@ -286,8 +286,7 @@ form > div.inline-row label {
 
 form > div.inline-row input,
 form > div.inline-row select {
-    flex: 1 1 0;
-    min-width: 0;
+    flex: 1 1 auto;
 }
 
 form input[type="submit"] {
